@@ -25,7 +25,7 @@ const Hero = () => {
           </p>
           <div className="mt-5">
             <a
-              href="/resume.pdf"
+              href="/AmanVyas-portfolio/resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#915EFF] hover:bg-[#804df0] text-white font-bold py-3 px-6 rounded-xl transition duration-300 ease-in-out inline-flex items-center gap-2 shadow-lg shadow-purple-900/50 hover:shadow-purple-900/80 active:scale-95"

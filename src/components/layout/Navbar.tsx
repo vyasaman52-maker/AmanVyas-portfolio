@@ -82,7 +82,7 @@ const Navbar = () => {
             </li>
           ))}
           <li className="cursor-pointer text-[18px] font-medium text-secondary hover:text-white">
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="/AmanVyas-portfolio/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
           </li>
         </ul>
 
@@ -119,7 +119,7 @@ const Navbar = () => {
                   setToggle(!toggle);
                 }}
               >
-                <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+                <a href="/AmanVyas-portfolio/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
               </li>
             </ul>
           </div>

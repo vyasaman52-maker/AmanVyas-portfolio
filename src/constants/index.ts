@@ -138,10 +138,10 @@ const experiences: TExperience[] = [
     date: "2023 - Present",
     points: [
       "Qualified GATE (Graduate Aptitude Test in Engineering) Examination.",
-      "Earned HackerRank Python (Basic) Certification. <a href='/hackerrank_python_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
-      "Completed Coursera Supervised Machine Learning Certification (DeepLearning.AI & Stanford Online). <a href='/coursera_ml_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
-      "Completed Udemy Machine Learning - Fundamental of Python Machine Learning Course. <a href='/udemy_ml_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
-      "Completed Pickl.AI & HCST Generative AI & AI Native Development Course. <a href='/pickl_ai_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
+      "Earned HackerRank Python (Basic) Certification. <a href='/AmanVyas-portfolio/hackerrank_python_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
+      "Completed Coursera Supervised Machine Learning Certification (DeepLearning.AI & Stanford Online). <a href='/AmanVyas-portfolio/coursera_ml_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
+      "Completed Udemy Machine Learning - Fundamental of Python Machine Learning Course. <a href='/AmanVyas-portfolio/udemy_ml_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
+      "Completed Pickl.AI & HCST Generative AI & AI Native Development Course. <a href='/AmanVyas-portfolio/pickl_ai_certificate.pdf' target='_blank' rel='noopener noreferrer' style='color: #915eff; font-weight: bold; text-decoration: underline;'>[View Certificate]</a>",
     ],
   },
 ];
